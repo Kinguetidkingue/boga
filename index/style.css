@@ -136,7 +136,7 @@ body {
   content: "-"!important;
   font-size: 20px!important;
   background-image: none !important;
-  animation: 0.3s background-color ease-in-out !important;
+  transition: 0.3s background-color ease-in-out !important;
 }
 }
 .accordion-body{
@@ -174,7 +174,7 @@ transition: 0.3s background-color ease-in-out !important;
     background-color: rgb(9, 145, 161) !important;
 }
 #OFFCANVAS{
-    font-family: 'Times New Roman', Times, serif!important;
+    font-family: Arial, Helvetica, sans-serif!important;
 }
 #OFFCAN{
     font-family: Arial, Helvetica, sans-serif!important;
@@ -737,11 +737,10 @@ border: 2px solid var(--bs-danger)!important;
 }
 #TOUBE{
     color: #000!important;
-    font-size: 16px !important;
+    font-size: 18px !important;
     font-weight: light !important;
-    margin-bottom: 2px !important;
-    background-color: transparent!important;
-    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif !important;
+    background-color: #fff!important;
+    font-family: Arial, Helvetica, sans-serif !important;
 }
 #TOUBE:hover{
     background-color: #3b9bdb!important;
@@ -749,9 +748,10 @@ border: 2px solid var(--bs-danger)!important;
     color: #fff!important;
 }
 #A-body{
-    line-height: 1.55 !important;
-    font-size: 16px !important;
-    font-family: Arial, Helvetica, sans-serif
+    line-height: 1.7 !important;
+    font-size: 18px !important;
+    font-family: Arial, Helvetica, sans-serif! important;
+    background-color: #fff!important;
 }
 #DD:hover{
 color: var(--bs-danger)!important;
