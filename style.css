@@ -800,10 +800,10 @@ font-family: "Space Mono", monospace !important;
     height : auto !important;
     justify-content: left !important;
     align-items: center !important;
-    color: #4f4f4f!important;
+    font-family: "Nunito", sans-serif;
+    line-height: 1.7 !important;
     font-size: 17px !important;
-    line-height: 1.5 !important;
-    font-family: Arial, Helvetica, sans-serif !important;
+    color: #575757!important;
     text-align: left! important;
     padding: 5px !important;
 }
@@ -865,10 +865,10 @@ font-family: "Space Mono", monospace !important;
     align-items: center !important;
     padding: 20px !important;
     text-align: start !important;
-    font-family: helvetica !important;
-    font-size: 17px !important;
+    font-family: "Nunito", sans-serif;
     line-height: 1.5 !important;
-    color: #4f4f4f!important;
+    font-size: 18px !important;
+    color: #575757!important;
 }
 #TOBA{
     background-image: linear-gradient(to bottom, rgb(180, 217, 252), #fff)!important;
@@ -1022,7 +1022,7 @@ font-family: "Space Mono", monospace !important;
     padding-bottom: 20px !important;
     justify-content: center !important;
     align-items: center !important;
-    background-color:#f3f3f3 !important;
+    background-color:#f2f2f2 !important;
 }
 #PROGRAMLANGUAGE{
 background-color: transparent! important;
@@ -1044,7 +1044,7 @@ font-family: "Space Mono", monospace !important;
     display: block !important;
     font-size: 15px !important;
     font-family: Helvetica, sans-serif!important;
-    color: #676767!important;
+    color: #707070!important;
     box-shadow: 0 1px 1rem 1px #9f9f9f !important;
     justify-content: center !important;
     border-radius : 0.5rem !important;
