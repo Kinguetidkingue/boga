@@ -463,6 +463,8 @@ li a:hover {
     text-decoration: none !important;
     font-family: Georgia, 'Times New Roman', Times, serif!important;    
     font-weight: light !important;
+    justify-content: center !important;
+    align-items: center !important;
 }
 #Lin a:hover {
     color: #ff0 !important;
