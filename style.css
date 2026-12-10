@@ -226,8 +226,7 @@ transition: 0.3s background-color ease-in-out !important;
     position: sticky !important;
     top: 0 !important;
     z-index: 1 !important;
-    border-top: 0.5px solid rgb(9, 145, 161)!important;
-    background-color:rgb(237, 253, 255)!important;
+    background-color: #fff !important;
     }
     #Navbar:hover{
         background-color: #fff !important;
